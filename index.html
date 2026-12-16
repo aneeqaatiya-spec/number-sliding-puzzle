@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#080f17">
+
+    <title> Mind Shift </title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- MAIN GAME CONTAINER -->
+    <div class="game-container">
+
+        <!-- GAME HEADER -->
+        <header class="header">
+
+            <h1 class="logo">
+                MYSTIC <span>TILES</span>
+            </h1>
+
+            <p>CHALLENGE YOUR MIND</p>
+
+        </header>
+
+
+        <!-- ========================= -->
+        <!-- 1. WELCOME SCREEN -->
+        <!-- ========================= -->
+
+        <section id="welcomeScreen" class="welcome-screen">
+
+            <div class="welcome-icon">✦</div>
+
+            <h2>READY TO PLAY?</h2>
+
+            <p>
+                Enter the world of puzzles.
+                Test your skills and challenge your mind!
+            </p>
+
+            <div class="welcome-details">
+
+                <div>
+                    <span>03</span>
+                    <small>DIFFICULTIES</small>
+                </div>
+
+                <div>
+                    <span>∞</span>
+                    <small>CHALLENGES</small>
+                </div>
+
+            </div>
+
+            <button
+                id="startGameBtn"
+                class="start-game-btn"
+                type="button">
+
+                START GAME
+                <span>➜</span>
+
+            </button>
+
+            <p class="welcome-note">
+                YOUR PUZZLE ADVENTURE STARTS HERE
+            </p>
+
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- 2. LEVEL SELECTION SCREEN -->
+        <!-- ========================= -->
+
+        <section
+            id="levelScreen"
+            class="level-screen"
+            hidden>
+
+            <div class="welcome-icon">◇</div>
+
+            <h2>SELECT YOUR LEVEL</h2>
+
+            <p>Choose your challenge to begin.</p>
+
+
+            <div class="difficulty-buttons">
+
+                <button
+                    id="easyBtn"
+                    type="button">
+
+                    <span>01</span>
+                    EASY
+                    <small>3 × 3 PUZZLE</small>
+
+                </button>
+
+
+                <button
+                    id="moderateBtn"
+                    type="button">
+
+                    <span>02</span>
+                    MODERATE
+                    <small>4 × 4 PUZZLE</small>
+
+                </button>
+
+
+                <button
+                    id="hardBtn"
+                    type="button">
+
+                    <span>03</span>
+                    HARD
+                    <small>5 × 5 PUZZLE</small>
+
+                </button>
+
+            </div>
+
+
+            <p class="level-note">
+                SELECT A DIFFICULTY TO START PLAYING
+            </p>
+
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- 3. GAME SCREEN -->
+        <!-- ========================= -->
+
+        <section id="gameScreen" hidden>
+
+
+            <!-- GAME INFORMATION -->
+
+            <div class="game-info">
+
+                <div class="info-card">
+
+                    <span>MOVES</span>
+
+                    <strong id="moves">0</strong>
+
+                </div>
+
+
+                <div class="info-card">
+
+                    <span>TIME</span>
+
+                    <strong id="timer">00:00</strong>
+
+                </div>
+
+            </div>
+
+
+            <!-- PUZZLE SECTION -->
+
+            <main class="puzzle-section">
+
+                <div class="puzzle-heading">
+
+                    <h2 id="levelTitle">
+                        EASY MODE
+                    </h2>
+
+                    <p id="levelDescription">
+                        Arrange the numbers in the correct order.
+                    </p>
+
+                </div>
+
+
+                <!-- PUZZLE BOARD -->
+
+                <div
+                    id="board"
+                    class="board">
+                </div>
+
+
+                <!-- GAME MESSAGE -->
+
+                <div
+                    id="message"
+                    class="message">
+
+                    Move the tiles and solve the puzzle!
+
+                </div>
+
+            </main>
+
+
+            <!-- GAME CONTROLS -->
+
+            <div class="buttons">
+
+                <button
+                    id="shuffleBtn"
+                    type="button">
+
+                    SHUFFLE
+
+                </button>
+
+
+                <button
+                    id="restartBtn"
+                    type="button">
+
+                    RESTART
+
+                </button>
+
+            </div>
+
+
+            <!-- BACK TO LEVEL SELECTION -->
+
+            <button
+                id="backBtn"
+                class="back-btn"
+                type="button">
+
+                ← CHANGE DIFFICULTY
+
+            </button>
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer>
+
+            MYSTIC TILES
+            <span>•</span>
+            PUZZLE ADVENTURE
+
+        </footer>
+
+    </div>
+
+
+    <!-- JAVASCRIPT FILE -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
